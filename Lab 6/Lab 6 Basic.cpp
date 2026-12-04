@@ -22,7 +22,7 @@ int main()
         sum += arr[i];
         
     }
-    std::cout << "Сумма: " << sum << std::endl;
+    cout << "Сумма: " << sum << endl;
 
     return 0;
 }
