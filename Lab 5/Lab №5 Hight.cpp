@@ -17,7 +17,6 @@ int main() {
 
     if (cin.fail()) {
         cin.clear();
-        cin.ignore(10000, '\n');
         cout << "Ошибка: введено не число." << endl;
         return 1;
     }
@@ -27,7 +26,6 @@ int main() {
 
     if (cin.fail()) {
         cin.clear();
-        cin.ignore(10000, '\n');
         cout << "Ошибка: введено не число." << endl;
         return 1;
     }
@@ -37,7 +35,6 @@ int main() {
 
     if (cin.fail()) {
         cin.clear();
-        cin.ignore(10000, '\n');
         cout << "Ошибка: введено не число." << endl;
         return 1;
     }
